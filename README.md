@@ -36,6 +36,7 @@ DSA Problem Solving
 | [0704-binary-search](https://github.com/Omkumar1130/LeetCode/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Omkumar1130/LeetCode/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Omkumar1130/LeetCode/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Omkumar1130/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Omkumar1130/LeetCode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -64,6 +65,7 @@ DSA Problem Solving
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1927-sum-game](https://github.com/Omkumar1130/LeetCode/tree/main/1927-sum-game/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Omkumar1130/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -89,4 +91,12 @@ DSA Problem Solving
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Omkumar1130/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Omkumar1130/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Omkumar1130/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
