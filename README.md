@@ -32,6 +32,7 @@ DSA Problem Solving
 | [0053-maximum-subarray](https://github.com/Omkumar1130/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/Omkumar1130/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0136-single-number](https://github.com/Omkumar1130/LeetCode/tree/main/0136-single-number/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/Omkumar1130/LeetCode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/Omkumar1130/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Omkumar1130/LeetCode/tree/main/0229-majority-element-ii/) | Medium |
 | [0436-find-right-interval](https://github.com/Omkumar1130/LeetCode/tree/main/0436-find-right-interval/) | Medium |
@@ -96,6 +97,7 @@ DSA Problem Solving
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Omkumar1130/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/Omkumar1130/LeetCode/tree/main/0152-maximum-product-subarray/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
