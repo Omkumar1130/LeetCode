@@ -32,6 +32,7 @@ DSA Problem Solving
 | [0053-maximum-subarray](https://github.com/Omkumar1130/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/Omkumar1130/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0136-single-number](https://github.com/Omkumar1130/LeetCode/tree/main/0136-single-number/) | Easy |
+| [0169-majority-element](https://github.com/Omkumar1130/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0436-find-right-interval](https://github.com/Omkumar1130/LeetCode/tree/main/0436-find-right-interval/) | Medium |
 | [0704-binary-search](https://github.com/Omkumar1130/LeetCode/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Omkumar1130/LeetCode/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
@@ -82,11 +83,13 @@ DSA Problem Solving
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Omkumar1130/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0436-find-right-interval](https://github.com/Omkumar1130/LeetCode/tree/main/0436-find-right-interval/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Omkumar1130/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
+| [0169-majority-element](https://github.com/Omkumar1130/LeetCode/tree/main/0169-majority-element/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -94,9 +97,15 @@ DSA Problem Solving
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Omkumar1130/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Omkumar1130/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Omkumar1130/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Omkumar1130/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Omkumar1130/LeetCode/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
