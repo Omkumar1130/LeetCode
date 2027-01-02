@@ -68,6 +68,7 @@ DSA Problem Solving
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Omkumar1130/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1927-sum-game](https://github.com/Omkumar1130/LeetCode/tree/main/1927-sum-game/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Omkumar1130/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Greedy
@@ -104,6 +105,7 @@ DSA Problem Solving
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Omkumar1130/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Omkumar1130/LeetCode/tree/main/0229-majority-element-ii/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Omkumar1130/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Omkumar1130/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
